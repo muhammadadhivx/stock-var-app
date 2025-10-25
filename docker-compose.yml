@@ -29,7 +29,7 @@ services:
     command: uvicorn main:app --host 0.0.0.0 --port 8000 --reload
     
   frontend:
-    build: ./frontend
+    build: ./fe
     container_name: frontend
     ports:
       - "3000:3000"
